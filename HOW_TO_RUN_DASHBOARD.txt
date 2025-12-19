@@ -1,0 +1,49 @@
+==========================================
+HOW TO RUN THE WEB DASHBOARD
+==========================================
+
+STEP 1: Open Terminal/Command Prompt
+   - Navigate to the project folder:
+     cd C:\Users\Hp\digital_twin
+
+STEP 2: Run the Dashboard
+   python -m streamlit run dashboard.py
+   
+   (Alternative if streamlit is in PATH: streamlit run dashboard.py)
+
+STEP 3: Browser Opens Automatically
+   - The dashboard will open at: http://localhost:8501
+   - If it doesn't open, copy the URL from terminal
+
+STEP 4: Explore the Dashboard
+   - Click "Run Complete Analysis" button in sidebar
+   - Navigate through the 5 tabs:
+     * Over Time - Daily trends
+     * By Building - Individual building analysis
+     * By Type - Building type comparison
+     * Forecast - Future predictions
+     * Data Tables - Detailed data
+
+STEP 5: Try What-If Scenarios
+   - Use sidebar to select scenario type
+   - Adjust sliders
+   - Click "Run Scenario" to see impact
+
+==========================================
+FOR PRESENTATIONS:
+==========================================
+
+1. Run the dashboard BEFORE your presentation
+2. Let it fully load
+3. Click "Run Complete Analysis" 
+4. Show the different tabs
+5. Run a scenario live to demonstrate interactivity
+
+The dashboard is PERFECT for showing your project because:
+- Everything is visual and easy to understand
+- Interactive charts (zoom, hover for details)
+- Professional appearance
+- No need to explain code - just show results
+
+==========================================
+

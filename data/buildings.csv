@@ -1,0 +1,10 @@
+building_id,building_type,area_sqft,occupancy,base_load
+B001,Academic,50000,150,2500
+B002,Residential,35000,200,1800
+B003,Laboratory,25000,50,3200
+B004,Library,40000,300,2100
+B005,Administrative,30000,80,1900
+B006,Recreation,20000,100,1600
+B007,Cafeteria,15000,150,2200
+B008,Research,35000,60,2800
+
